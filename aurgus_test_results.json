@@ -1,0 +1,54 @@
+{
+  "results": {
+    "status": "computed",
+    "latency_seconds": 0.2963423728942871,
+    "timestamp": 1798141751.1474445,
+    "scenario": "revenue_606",
+    "total_allocated": 797.96,
+    "allocation_accuracy": 0.9999949872425322,
+    "steps_count": null,
+    "allocations_count": 5,
+    "error": null,
+    "dataset_metrics": {
+      "total_transaction_amount": 0,
+      "total_gl_amount": 797964000.0,
+      "transaction_count": 750,
+      "gl_entry_count": 12,
+      "reconciliation_variance": 1.0
+    }
+  },
+  "validation": {
+    "passed": [
+      [
+        "latency",
+        "0.296s"
+      ],
+      [
+        "allocation_accuracy",
+        "100.00%"
+      ]
+    ],
+    "failed": [],
+    "skipped": []
+  },
+  "acceptable_limits": {
+    "latency_seconds": {
+      "min": 0.1,
+      "max": 10.0,
+      "description": "Response time for Aurgus calculation must be <10s"
+    },
+    "confidence_score": {
+      "min": 0.5,
+      "max": 1.0,
+      "description": "Aurgus confidence in the allocation must be >=0.5"
+    },
+    "calculation_returned": {
+      "description": "Aurgus must return a valid calculation result (not empty)"
+    },
+    "allocation_accuracy": {
+      "min": 0.9,
+      "max": 1.0,
+      "description": "Allocated revenue should closely match GL entries (\u00b110% tolerance)"
+    }
+  }
+}
