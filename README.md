@@ -136,7 +136,7 @@ To reproduce this exact test run:
 
 ```bash
 # Step 1: Clone this repository
-git clone https://github.com/mydealsgroup/aurgus-test-public
+git clone https://github.com/iTsUnconventional/aurgus-test-public
 cd aurgus-test-public
 
 # Step 2: Set your Aurgus MCP token
@@ -201,7 +201,7 @@ This repository is **public and readable by any external controller**. You may:
 ## Support & Questions
 
 For questions about this test suite or Aurgus revenue reconciliation:
-- **Issue Tracker:** [GitHub Issues](https://github.com/mydealsgroup/aurgus-test-public/issues)
+- **Issue Tracker:** [GitHub Issues](https://github.com/iTsUnconventional/aurgus-test-public/issues)
 - **Email:** devops@mydealsgroup.com
 
 ---
