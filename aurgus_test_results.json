@@ -1,8 +1,8 @@
 {
   "results": {
     "status": "computed",
-    "latency_seconds": 0.2963423728942871,
-    "timestamp": 1798141751.1474445,
+    "latency_seconds": 1.0426380634307861,
+    "timestamp": 1798269728.7504387,
     "scenario": "revenue_606",
     "total_allocated": 797.96,
     "allocation_accuracy": 0.9999949872425322,
@@ -21,7 +21,7 @@
     "passed": [
       [
         "latency",
-        "0.296s"
+        "1.043s"
       ],
       [
         "allocation_accuracy",
